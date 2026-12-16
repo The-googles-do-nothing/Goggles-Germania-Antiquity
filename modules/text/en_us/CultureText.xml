@@ -44,7 +44,7 @@
 		</Row>
 		
 		<Row Tag="LOC_MOD_GERMANIA_GRANT_UNIT_DESCRIPTION">
-			<Text>Gain an [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Subui Unit[/TIP] when you construct a [icon:YIELD_HAPPINESS] Happiness [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP] in a Fishing/Farming town.</Text>
+			<Text>Gain an [TIP:LOC_PEDIA_CONCEPTS_CIVILIAN_UNIT_TOOLTIP]Civilian Unit[/TIP] when chosing a Focus of [B]Fishing/Farming[/B] town.</Text>
 		</Row>
 
 		<Row Tag="LOC_CIVIC_GERMANIA_MIDGARD_NAME">
