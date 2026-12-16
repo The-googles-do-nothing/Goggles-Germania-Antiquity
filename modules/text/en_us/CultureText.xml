@@ -99,7 +99,7 @@
 			<Text>Galstar</Text>
 		</Row>
 		<Row Tag="LOC_TRADITION_GERMANIA_GALSTAR_DESCRIPTION">
-			<Text>Happiness Buildings have +1[icon:YIELD_HAPPINESS] Happiness adjacency with Tundra.</Text>
+			<Text>Happiness Buildings have +2[icon:YIELD_HAPPINESS] Happiness on Tundra.</Text>
 		</Row>
 		<!-- ==================================================	-->
 		<!--	EXPLORATION								-->

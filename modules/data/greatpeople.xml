@@ -19,7 +19,7 @@
 		<Row Type="GREAT_PERSON_INDIVIDUAL_FOLC_BOIORIX" Kind="KIND_GREAT_PERSON_INDIVIDUAL"/>
 	</Types>
 	<GreatPersonClasses>
-		<Row GreatPersonClassType="GREAT_PERSON_CLASS_FOLC" Name="LOC_UNIT_FOLC_JEC_NAME" UnitType="UNIT_FOLC_JEC"  ConstructibleType="BUILDING_PALACE" AvailableInTimeline="true" GenerateDuplicateIndividuals="true" PseudoYieldType="PSEUDOYIELD_STANDING_ARMY_COMMANDER" IconString="unitflag_folc" ActionIcon="action_greatperson"/>
+		<Row GreatPersonClassType="GREAT_PERSON_CLASS_FOLC" Name="LOC_UNIT_FOLC_JEC_NAME" UnitType="UNIT_FOLC_JEC"  AvailableInTimeline="false" GenerateDuplicateIndividuals="true" PseudoYieldType="PSEUDOYIELD_STANDING_ARMY_COMMANDER" IconString="unitflag_folc" ActionIcon="action_greatperson"/>
 	</GreatPersonClasses>
 	<GreatPersonIndividuals>
 		<!--Germania-->
