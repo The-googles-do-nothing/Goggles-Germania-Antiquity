@@ -45,7 +45,7 @@
 			<Text>Veleda seeress of the Bructeri</Text>
 		</Row>
 		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_FOLC_VELEDA_DESCRIPTION">
-			<Text>Receive the Amber [icon:RADIAL_RESOURCES] Resource in the [icon:NOTIFICATION_SELECT_CAPITAL]Capital. [n]Amber provides {LOC_RESOURCE_AMBER_JEC_TOOLTIP}.</Text>
+			<Text>Receive the Salt [icon:RADIAL_RESOURCES] Resource in the [icon:NOTIFICATION_SELECT_CAPITAL]Capital.</Text>
 		</Row>
 
 		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_FOLC_PIPARA_NAME">
@@ -82,7 +82,7 @@
 			<Text>Hermanafrid of the Thuringii</Text>
 		</Row>
 		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_FOLC_HERMANAFRID_DESCRIPTION">
-			<Text>Grants 2 Units with increased movement.</Text>
+			<Text>Grants 2 Ranged Units with increased movement with Animal Husbandry.</Text>
 		</Row>
 		<Replace Tag="LOC_GREATPERSON_GRANT_RANGED">
 			<Text>Grants 2 Units with increased movement.</Text>
@@ -91,7 +91,7 @@
 			<Text>Boiorix of the Cimbri</Text>
 		</Row>
 		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_FOLC_BOIORIX_DESCRIPTION">
-			<Text>Grants 2 Units with with increased Combat Strength.</Text>
+			<Text>Grants 2 Siege Units with with increased Combat Strength with The Wheel.</Text>
 		</Row>
 		<Replace Tag="LOC_GREATPERSON_GRANT_SIEGE">
 			<Text>Creates 2 Units with with increased Combat Strength.</Text>

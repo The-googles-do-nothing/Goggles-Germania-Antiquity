@@ -25,8 +25,8 @@
 	</Modifier>
 
 	<!-- VELEDA -->
-	<Modifier id="MOD_GREAT_PERSON_VELEDA_ATTACH_AMBER_JEC" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_ADD_RESOURCE_TO_PLOT" permanent="true">
-		<Argument name="ResourceType">RESOURCE_AMBER_JEC</Argument>
+	<Modifier id="MOD_GREAT_PERSON_VELEDA_ATTACH_SALT_JEC" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_ADD_RESOURCE_TO_PLOT" permanent="true">
+		<Argument name="ResourceType">RESOURCE_SALT</Argument>
 	</Modifier> 
 
 	<!-- PIPARA -->
@@ -87,7 +87,6 @@
 		<Argument name="UnitTag">UNIT_CLASS_SIEGE</Argument>
 		<Argument name="UnitAbilityType">ABILITY_GERMANIA_COMBAT_STRENGTH_JEC</Argument>
 		<Argument name="Amount">2</Argument>
-		<String context="Summary">LOC_GREATPERSON_GRANT_SIEGE</String>
 	</Modifier>
 
 	<Modifier id="GREAT_PERSON_BOIORIX_GRANT_UNIT_II" collection="COLLECTION_UNIT_NEAREST_OWNER_CITY" effect="EFFECT_GRANT_UNIT_OF_CLASS_AND_APPLY_ABILITY" run-once="true" permanent="true">
@@ -100,7 +99,6 @@
 		<Argument name="UnitTag">UNIT_CLASS_INFANTRY</Argument>
 		<Argument name="UnitAbilityType">ABILITY_GERMANIA_COMBAT_STRENGTH_JEC</Argument>
 		<Argument name="Amount">2</Argument>
-		<String context="Summary">LOC_GREATPERSON_GRANT_SIEGE</String>
 	</Modifier>
 
 </GameEffects>
