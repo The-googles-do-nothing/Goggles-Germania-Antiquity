@@ -249,7 +249,6 @@
 					<Item>text/en_us/LoadingText.xml</Item>
 					<Item>text/en_us/ModuleText.xml</Item>
 					<Item>text/en_us/NarrativeStoriesText.xml</Item>
-					<Item>text/en_us/ResourcesText.xml</Item>
 					<Item>text/en_us/UnitSharedText.xml</Item>	
 					<Item>text/en_us/UnitText.xml</Item>	
 					<Item>text/en_us/UnitExplorationText.xml</Item>	
